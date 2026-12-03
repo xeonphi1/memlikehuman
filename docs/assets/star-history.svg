@@ -10,43 +10,44 @@
 <text x="36" y="159.0" font-size="11">1</text>
 <path d="M64 80 H824" stroke="#23394f"/>
 <text x="36" y="84" font-size="11">2</text>
-<polyline points="64.00,155.00 85.71,155.00 107.43,80.00 129.14,80.00 150.86,80.00 172.57,80.00 194.29,80.00 216.00,80.00 259.43,80.00 281.14,80.00 302.86,80.00 324.57,80.00 346.29,80.00 368.00,80.00 389.71,80.00 411.43,80.00 433.14,80.00 454.86,80.00 476.57,80.00 498.29,80.00 520.00,80.00 541.71,80.00 563.43,80.00 585.14,80.00 606.86,80.00 628.57,80.00 650.29,80.00 672.00,80.00 693.71,80.00 715.43,80.00 737.14,80.00 758.86,80.00 780.57,80.00 802.29,80.00 824.00,80.00" fill="none" stroke="#5ee0d0" stroke-width="3"/>
+<polyline points="64.00,155.00 84.54,155.00 105.08,80.00 125.62,80.00 146.16,80.00 166.70,80.00 187.24,80.00 207.78,80.00 248.86,80.00 269.41,80.00 289.95,80.00 310.49,80.00 331.03,80.00 351.57,80.00 372.11,80.00 392.65,80.00 413.19,80.00 433.73,80.00 454.27,80.00 474.81,80.00 495.35,80.00 515.89,80.00 536.43,80.00 556.97,80.00 577.51,80.00 598.05,80.00 618.59,80.00 639.14,80.00 659.68,80.00 680.22,80.00 700.76,80.00 721.30,80.00 741.84,80.00 762.38,80.00 782.92,80.00 824.00,80.00" fill="none" stroke="#5ee0d0" stroke-width="3"/>
 <circle cx="64.00" cy="155.00" r="3" fill="#5ee0d0"/>
-<circle cx="85.71" cy="155.00" r="3" fill="#5ee0d0"/>
-<circle cx="107.43" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="129.14" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="150.86" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="172.57" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="194.29" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="216.00" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="259.43" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="281.14" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="302.86" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="324.57" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="346.29" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="368.00" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="389.71" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="411.43" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="433.14" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="454.86" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="476.57" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="498.29" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="520.00" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="541.71" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="563.43" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="585.14" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="606.86" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="628.57" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="650.29" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="672.00" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="693.71" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="715.43" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="737.14" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="758.86" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="780.57" cy="80.00" r="3" fill="#5ee0d0"/>
-<circle cx="802.29" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="84.54" cy="155.00" r="3" fill="#5ee0d0"/>
+<circle cx="105.08" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="125.62" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="146.16" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="166.70" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="187.24" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="207.78" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="248.86" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="269.41" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="289.95" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="310.49" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="331.03" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="351.57" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="372.11" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="392.65" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="413.19" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="433.73" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="454.27" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="474.81" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="495.35" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="515.89" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="536.43" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="556.97" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="577.51" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="598.05" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="618.59" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="639.14" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="659.68" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="680.22" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="700.76" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="721.30" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="741.84" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="762.38" cy="80.00" r="3" fill="#5ee0d0"/>
+<circle cx="782.92" cy="80.00" r="3" fill="#5ee0d0"/>
 <circle cx="824.00" cy="80.00" r="3" fill="#5ee0d0"/>
 <text x="64" y="254" font-size="12">2026-10-27</text>
-<text x="824" y="254" font-size="12" text-anchor="end">2026-12-01</text>
+<text x="824" y="254" font-size="12" text-anchor="end">2026-12-03</text>
 <text x="824" y="36" font-size="18" fill="#5ee0d0" text-anchor="end">2 stars</text>
 <text x="36" y="281" font-size="11">Source: GitHub repository API · sampled counts can rise or fall · no reconstructed history</text></g></svg>
